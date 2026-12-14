@@ -4,10 +4,10 @@
 
 ```sh
 python -m pip install -r requirements.txt -r requirements-analysis.txt
-bash scripts/static-analysis.sh reports/local.md
+bash scripts/static-analysis.sh
 ```
 
-[Вывод до исправлений](reports/before.md) и [локальный итоговый прогон](reports/local.md) содержат команды и коды возврата. В [GitHub Actions](https://github.com/AlimAlb/hse-testing-task6/actions/workflows/static-analysis.yml) тот же скрипт запускается на `push` и `pull_request`. При успешном запуске отчёт виден в сводке задания и доступен как артефакт `static-analysis`.
+[Вывод до исправлений](reports/before.md) содержит команды и коды возврата. В [GitHub Actions](https://github.com/AlimAlb/hse-testing-task6/actions/workflows/static-analysis.yml) тот же скрипт запускается на `push` и `pull_request`. При успешном запуске отчёт виден в сводке задания и доступен как артефакт `static-analysis`.
 
 ## Что было исправлено
 
